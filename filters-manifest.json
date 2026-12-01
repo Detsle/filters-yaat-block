@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "filterVersion": "1.0.7",
-  "generatedAt": "2026-11-20T20:13:17Z",
+  "filterVersion": "1.0.8",
+  "generatedAt": "2026-12-01T06:43:00Z",
   "minimumExtensionVersion": "1.1",
   "categories": {
     "dzenSuggest": {
@@ -26,8 +26,8 @@
     },
     "yandexSearch": {
       "path": "filters/yandex-search.css",
-      "sha256": "fd09545601d1427841a879e8886ddb3eb5665663caceb45a60de2131d14d0c24",
-      "bytes": 6698
+      "sha256": "33afc3840e73d00c3e5c282fbb731fa739b1204a7c21c2632bf28af2af6eda67",
+      "bytes": 7691
     },
     "yandexWeather": {
       "path": "filters/yandex-weather.css",
