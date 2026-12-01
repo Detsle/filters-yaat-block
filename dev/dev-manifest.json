@@ -1,12 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
-  "generatedAt": "2026-12-01T06:45:50Z",
-  "categories": {
-    "yandexSearch": {
-      "path": "dev/yandex-search.css",
-      "sha256": "04a97684bb59d4014021bbd66a32b3bf4ccf3acecba5576baca602192f7c3f08",
-      "bytes": 992
-    }
-  }
+  "revision": 2,
+  "generatedAt": "2026-12-01T06:43:00Z",
+  "categories": {}
 }
