@@ -1,7 +1,6 @@
-/* Yandex Documents PDF viewer: hide the native Direct placements.
-   The captured viewer exposes both ad slots as .zxjsgw wrappers inside
-   .embed-docs.with-native-direct. This removes the host container while
-   leaving the document pages and viewer controls intact. */
-.embed-docs.with-native-direct .zxjsgw {
+/* Yandex Documents PDF viewer: hide only the two native Direct hosts.
+   In the captured DOM they are direct children of the viewer page wrapper.
+   Keep the PDF page canvases, toolbar and controls untouched. */
+.embed-docs.with-native-direct .js-doc-html > div[class^="pages_"] > div.zxjsgw {
   display: none !important;
 }
