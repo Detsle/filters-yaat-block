@@ -54,7 +54,7 @@
 | `yandexRealty` | [`filters/yandex-realty.css`](filters/yandex-realty.css) |
 | `kinopoisk` | [`filters/kinopoisk.css`](filters/kinopoisk.css) |
 
-The `yandexMail` production category also includes the universal selector for advertising containers in the Yandex Documents PDF viewer. Extension 1.2 registers the matching content script on `docviewer.yandex.ru` across frames.
+Production-категория `yandexMail` также включает универсальный селектор рекламных контейнеров в PDF-просмотрщике Яндекс Документов. Расширение 1.2 регистрирует соответствующий content script на `docviewer.yandex.ru` во всех подходящих фреймах.
 
 ## DEV-фильтры
 
