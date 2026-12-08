@@ -13,6 +13,6 @@ div.uzpsplrzh:has(> div.csr-uniq3):has(> div.csr-uniq4),
 /* Yandex Documents: hide ad hosts within the PDF page list.
    Each host has two adjacent direct marker children. Their generated suffixes
    and the host's generated class/ID vary between documents. */
-.js-doc-html > div[class^="pages_"] > div:has(> div[class^="csr-uniq"] + div[class^="csr-uniq"]) {
+div[class^="pages_"] > div:has(> div[class^="csr-uniq"] + div[class^="csr-uniq"]) {
   display: none !important;
 }
