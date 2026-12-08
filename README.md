@@ -6,10 +6,12 @@
 
 ## Актуальные версии
 
-- **Рабочая версия расширения (сборка для следующей публикации):** 1.2 — [страница Я@ Block в Chrome Web Store](https://chromewebstore.google.com/detail/%D1%8F-block/dmdfdbjipjebnnhbjnmikjofmipkpana)
+- **Рабочая версия расширения:** 1.2
 - **Рабочая база фильтров:** 1.0.9
 
-*Примечание: версия базы фильтров не зависит от версии расширения и обновляется отдельно.*
+[![Available in the Chrome Web Store](assets/chrome-web-store-badge.png)](https://chromewebstore.google.com/detail/%D1%8F-block/dmdfdbjipjebnnhbjnmikjofmipkpana)
+
+*Версия базы фильтров не зависит от версии расширения и обновляется отдельно.*
 
 ## Формат базы
 
