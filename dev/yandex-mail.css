@@ -6,24 +6,11 @@
   display: none !important;
 }
 
-/* Yandex Documents PDF viewer — current native Direct slots (docviewer.yandex.ru).
-   The advertisement creatives are rendered inside closed Shadow DOM roots.
-   Their outer host remains in the light DOM as .fsrkuini with a generated id.
-   In the supplied snapshot there are exactly two such hosts inside the page
-   list: one immediately before the PDF page, another immediately after it.
-   Hide the host containers, not the inaccessible .ya-unit-item internals. */
-.embed-docs.with-native-direct .js-doc-html > div > div.fsrkuini[id] {
+/* Yandex Documents PDF viewer — TOP native Direct ad slot only.
+   In the captured DOM, .js-doc-html contains the page-list div. Its first
+   direct div child with .fsrkuini is the upper ad host. The next .fsrkuini
+   is after the PDF page and is intentionally not selected by this rule.
+   The closed Shadow DOM internals are not queried; the outer host is hidden. */
+.embed-docs.with-native-direct .js-doc-html > div > div.fsrkuini:first-of-type:has(> [class^="csr-uniq"]) {
   display: none !important;
-}
-
-/* The top native placement increases the viewer's header spacer from 110px
-   to 184px. Restore the normal 110px offset after removing that placement. */
-.embed-docs.with-native-direct .fullscreen-container::before {
-  height: 110px !important;
-}
-
-/* The bottom placement reserves 100px below the document. Restore the normal
-   80px document margin while keeping the ordinary page spacing intact. */
-.embed-docs.with-bottom-native-direct .js-doc-html:not(.html_onePage_yWNCKiYCwdIYY9jo) {
-  margin-bottom: 80px !important;
 }
