@@ -1,12 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
-  "generatedAt": "2026-12-07T12:55:00Z",
+  "revision": 5,
+  "generatedAt": "2026-12-08T06:55:00Z",
   "categories": {
     "yandexMail": {
       "path": "dev/yandex-mail.css",
-      "sha256": "7e1b3e6676e3d600de2d0070f59050089d811413c800b3721e201a939d543db1",
-      "bytes": 325
+      "sha256": "dc4c1fdabdb8b15d8e8b2016de66eb840040426f59ca56c73ca6b91647777db1",
+      "bytes": 307
+    },
+    "kinopoisk": {
+      "path": "dev/kinopoisk.css",
+      "sha256": "df69ed7607cd132ac61ae34da3dba1ccb541cdb53a9c38784eb65983e0f6dd06",
+      "bytes": 585
     }
   }
 }
