@@ -11,10 +11,10 @@
 /* Previously observed compact Direct host. */
 div.uzpsplrzh:has(> div.csr-uniq3):has(> div.csr-uniq4),
 
-/* New upper recommendation block supplied for this test. */
-div.wvmwlmos:has(> div.csr-uniq3):has(> div.csr-uniq4),
-
-/* New lower recommendation block supplied for this test. */
-div.wvmwlmos:has(> div.csr-uniq7):has(> div.csr-uniq8) {
+/* Current upper and lower recommendation hosts.
+   Do not rely on generated IDs or hashed host classes: match the two direct
+   shadow-root marker children that identify each outer advertisement host. */
+div:has(> div.csr-uniq3):has(> div.csr-uniq4),
+div:has(> div.csr-uniq7):has(> div.csr-uniq8) {
   display: none !important;
 }
