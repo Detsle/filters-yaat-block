@@ -5,3 +5,25 @@
 .vyxar:has(> [class^="csr-uniq"]) {
   display: none !important;
 }
+
+/* Yandex Documents PDF viewer — current native Direct slots (docviewer.yandex.ru).
+   The advertisement creatives are rendered inside closed Shadow DOM roots.
+   Their outer host remains in the light DOM as .fsrkuini with a generated id.
+   In the supplied snapshot there are exactly two such hosts inside the page
+   list: one immediately before the PDF page, another immediately after it.
+   Hide the host containers, not the inaccessible .ya-unit-item internals. */
+.embed-docs.with-native-direct .js-doc-html > div > div.fsrkuini[id] {
+  display: none !important;
+}
+
+/* The top native placement increases the viewer's header spacer from 110px
+   to 184px. Restore the normal 110px offset after removing that placement. */
+.embed-docs.with-native-direct .fullscreen-container::before {
+  height: 110px !important;
+}
+
+/* The bottom placement reserves 100px below the document. Restore the normal
+   80px document margin while keeping the ordinary page spacing intact. */
+.embed-docs.with-bottom-native-direct .js-doc-html:not(.html_onePage_yWNCKiYCwdIYY9jo) {
+  margin-bottom: 80px !important;
+}
