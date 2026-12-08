@@ -1,6 +1,7 @@
-/* Yandex Documents PDF viewer: hide only the two native Direct recommendation hosts.
-   Both are direct children of the viewer page wrapper and contain Yandex ad links.
-   Keep the PDF page canvases, toolbar and controls untouched. */
-.embed-docs.with-native-direct .zxjsgw {
+/* Yandex Documents PDF viewer: hide only native Direct recommendation hosts.
+   Older viewer markup uses .zxjsgw; newer markup uses .vyxar.
+   Both are ad hosts whose closed Shadow DOM contains Yandex recommendation ads. */
+.embed-docs.with-native-direct .zxjsgw,
+.embed-docs.with-native-direct .vyxar {
   display: none !important;
 }
