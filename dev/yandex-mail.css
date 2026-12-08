@@ -1,24 +1,20 @@
-/* Yandex Documents PDF viewer: hide only native Direct recommendation hosts.
-   Older viewer markup uses .zxjsgw. Current markup exposes the host as .vyxar
-   with a generated csr-uniq* direct child for its closed Shadow DOM widget. */
+/* Yandex Documents PDF viewer: legacy native Direct hosts. */
 .embed-docs.with-native-direct .zxjsgw,
-.vyxar:has(> [class^="csr-uniq"]) {
-  display: none !important;
-}
 
-/* Yandex Documents PDF viewer — TOP native Direct ad slot only.
-   In the captured DOM, .js-doc-html contains the page-list div. Its first
-   direct div child with .fsrkuini is the upper ad host. The next .fsrkuini
-   is after the PDF page and is intentionally not selected by this rule.
-   The closed Shadow DOM internals are not queried; the outer host is hidden. */
-.embed-docs.with-native-direct .js-doc-html > div > div.fsrkuini:first-of-type:has(> [class^="csr-uniq"]) {
-  display: none !important;
-}
+/* Current PDF viewer: hide both ad slots inside the PDF page list.
+   The two saved hosts are direct children of .pages_* and carry a csr-uniq* marker. */
+.embed-docs.with-native-direct .js-doc-html > div[class^="pages_"] > div.fsrkuini:has(> div[class^="csr-uniq"]),
 
-/* Yandex Documents PDF viewer — current Direct widget host from the supplied DOM.
-   The advertisement is rendered in a closed Shadow DOM. Target only its outer
-   light-DOM host, identified by the widget class and its two dedicated direct
-   shadow-root marker children. Do not select the document or the lower slot. */
-div.uzpsplrzh:has(> div.csr-uniq3):has(> div.csr-uniq4) {
+/* Previously observed new Direct host with a closed Shadow DOM. */
+.vyxar:has(> [class^="csr-uniq"]),
+
+/* Previously observed compact Direct host. */
+div.uzpsplrzh:has(> div.csr-uniq3):has(> div.csr-uniq4),
+
+/* New upper recommendation block supplied for this test. */
+div.wvmwlmos:has(> div.csr-uniq3):has(> div.csr-uniq4),
+
+/* New lower recommendation block supplied for this test. */
+div.wvmwlmos:has(> div.csr-uniq7):has(> div.csr-uniq8) {
   display: none !important;
 }
