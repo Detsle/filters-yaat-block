@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 15,
-  "generatedAt": "2026-12-08T10:19:28Z",
+  "revision": 16,
+  "generatedAt": "2026-12-08T11:16:00Z",
   "categories": {
     "yandexMail": {
       "path": "dev/yandex-mail.css",
-      "sha256": "37a8698655b56429c6b4262454406ea0d28fb53f734dcffc8276a55ed44fe41f",
-      "bytes": 816
+      "sha256": "3a47efd34d8a39f45bb269b01b0e9d7a02fd7ef7998efc018381796cc1fe3e68",
+      "bytes": 185
     }
   }
 }
