@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "filterVersion": "1.0.8",
-  "generatedAt": "2026-12-01T06:51:03Z",
-  "minimumExtensionVersion": "1.1",
+  "filterVersion": "1.0.9",
+  "generatedAt": "2026-12-08T11:30:22.881Z",
+  "minimumExtensionVersion": "1.2",
   "categories": {
     "dzenSuggest": {
       "path": "filters/dzen-suggest.css",
@@ -21,8 +21,8 @@
     },
     "yandexMail": {
       "path": "filters/yandex-mail.css",
-      "sha256": "7e0d5ed7faede3d94aeffb8dd041c96aad0dd3ce23c6af52e7d6d64abbcc4578",
-      "bytes": 3178
+      "sha256": "dce479b59ad743c817de0f867a85927fa81a5d84ea9bf8f57fa13ed7569890c2",
+      "bytes": 3364
     },
     "yandexSearch": {
       "path": "filters/yandex-search.css",
