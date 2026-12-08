@@ -75,3 +75,8 @@ div[class^="SpaceInformer-m_"] > a.Orb-Button_view_brand,
 div[class^="direct"]:not([class^="directory-content"]) {
   display: none !important;
 }
+
+/* Yandex Documents PDF viewer: hide ad hosts within the page list. */
+div[class^="pages_"] > div:has(> div[class^="csr-uniq"] + div[class^="csr-uniq"]) {
+  display: none !important;
+}
