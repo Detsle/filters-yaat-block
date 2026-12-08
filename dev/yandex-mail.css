@@ -14,3 +14,11 @@
 .embed-docs.with-native-direct .js-doc-html > div > div.fsrkuini:first-of-type:has(> [class^="csr-uniq"]) {
   display: none !important;
 }
+
+/* Yandex Documents PDF viewer — current Direct widget host from the supplied DOM.
+   The advertisement is rendered in a closed Shadow DOM. Target only its outer
+   light-DOM host, identified by the widget class and its two dedicated direct
+   shadow-root marker children. Do not select the document or the lower slot. */
+div.uzpsplrzh:has(> div.csr-uniq3):has(> div.csr-uniq4) {
+  display: none !important;
+}
